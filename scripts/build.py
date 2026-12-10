@@ -105,9 +105,9 @@ def main():
         SECTION.format(id=s["id"], title=both(html.escape(s["titleZh"]), html.escape(s["title"])),
                        cards="\n\n".join(card(a) for a in s["apps"]))
         for s in sections))
-    page = set_meta(page, "description", f"Leo Chen (Bamboo Grove Studio) — freelance Android developer. 承接 Android App 開發。Apps: {listed}.")
-    page = set_meta(page, "keywords", ", ".join(["Leo Chen", "Bamboo Grove Studio", "Android developer", "freelance", "App 接案", *names]))
-    page = set_meta(page, "og:description", f"Android App 接案與作品展示 · Freelance Android development. {listed}.")
+    page = set_meta(page, "description", f"Leo Chen (Bamboo Grove Studio) — freelance app and web system developer. 承接 App 與網頁系統開發。Apps: {listed}.")
+    page = set_meta(page, "keywords", ", ".join(["Leo Chen", "Bamboo Grove Studio", "Android developer", "web developer", "freelance", "App 接案", "系統開發", *names]))
+    page = set_meta(page, "og:description", f"App 與網頁系統接案、作品展示 · Freelance app and web system development. {listed}.")
     path.write_text(page, encoding="utf-8")
     print(f"index.html updated with {len(apps)} apps")
 
