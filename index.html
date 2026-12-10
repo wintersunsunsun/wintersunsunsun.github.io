@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant" data-lang="zh">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Basic SEO -->
-  <title>Bamboo Grove Studio | Our Apps</title>
-  <meta name="description" content="Bamboo Grove Studio develops lightweight Android apps and games, including Barcode Scanner, Fat Record, Mandala Grid, Classic Sudoku, Classic 2048, and Classic Snake." />
-  <meta name="keywords" content="Bamboo Grove Studio, Android apps, Barcode Scanner, Fat Record, Mandala Grid, Classic Sudoku, Classic 2048, Classic Snake" />
-  <meta name="author" content="Bamboo Grove Studio" />
+  <title>Leo Chen · Bamboo Grove Studio</title>
+  <meta name="description" content="Leo Chen (Bamboo Grove Studio) — freelance Android developer. 承接 Android App 開發。Apps: Barcode Scanner, Fat Record, Mandala Grid, Classic Sudoku, Classic 2048, and Classic Snake." />
+  <meta name="keywords" content="Leo Chen, Bamboo Grove Studio, Android developer, freelance, App 接案, Barcode Scanner, Fat Record, Mandala Grid, Classic Sudoku, Classic 2048, Classic Snake" />
+  <meta name="author" content="Leo Chen" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://wintersunsunsun.github.io/" />
   <link rel="icon" href="img/favicon.png" />
@@ -17,8 +17,8 @@
   <!-- Open Graph (Facebook, LINE, Discord, etc.) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Bamboo Grove Studio" />
-  <meta property="og:title" content="Bamboo Grove Studio | Our Apps" />
-  <meta property="og:description" content="A showcase of lightweight Android apps and games: Barcode Scanner, Fat Record, Mandala Grid, Classic Sudoku, Classic 2048, and Classic Snake." />
+  <meta property="og:title" content="Leo Chen · Bamboo Grove Studio" />
+  <meta property="og:description" content="Android App 接案與作品展示 · Freelance Android development. Barcode Scanner, Fat Record, Mandala Grid, Classic Sudoku, Classic 2048, and Classic Snake." />
   <meta property="og:url" content="https://wintersunsunsun.github.io/" />
   <meta property="og:image" content="https://wintersunsunsun.github.io/img/og-image.jpeg" />
   <meta property="og:image:width" content="1200" />
@@ -28,8 +28,8 @@
 
   <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Bamboo Grove Studio | Our Apps" />
-  <meta name="twitter:description" content="A showcase of lightweight Android apps and games by Bamboo Grove Studio." />
+  <meta name="twitter:title" content="Leo Chen · Bamboo Grove Studio" />
+  <meta name="twitter:description" content="Android App 接案與作品展示 · Freelance Android development by Leo Chen." />
   <meta name="twitter:image" content="https://wintersunsunsun.github.io/img/og-image.jpeg" />
 
   <!-- Structured data (JSON-LD) -->
@@ -42,14 +42,23 @@
         "@id": "https://wintersunsunsun.github.io/#website",
         "name": "Bamboo Grove Studio",
         "url": "https://wintersunsunsun.github.io/",
-        "description": "A showcase of lightweight Android apps and games by Bamboo Grove Studio.",
-        "inLanguage": "en"
+        "description": "Portfolio of Leo Chen, freelance Android developer (Bamboo Grove Studio).",
+        "inLanguage": ["zh-Hant", "en"]
       },
       {
         "@type": "Organization",
         "@id": "https://wintersunsunsun.github.io/#organization",
         "name": "Bamboo Grove Studio",
-        "url": "https://wintersunsunsun.github.io/"
+        "url": "https://wintersunsunsun.github.io/",
+        "founder": { "@id": "https://wintersunsunsun.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wintersunsunsun.github.io/#person",
+        "name": "Leo Chen",
+        "jobTitle": "Android Developer",
+        "url": "https://wintersunsunsun.github.io/",
+        "sameAs": ["https://github.com/wintersunsunsun"]
       }
     ]
   }
@@ -197,12 +206,12 @@
     }
 
     .app-section {
-      margin-top: 42px;
+      margin-top: 30px;
     }
 
     .section-title {
       margin: 0 0 18px;
-      font-size: 1.65rem;
+      font-size: 1.25rem;
       line-height: 1.25;
     }
 
@@ -278,7 +287,39 @@
       min-height: 78px;
     }
 
-    .app-link {
+    html { scroll-behavior: smooth; }
+
+    html[data-lang="zh"] [lang="en"],
+    html[data-lang="en"] body [lang="zh-Hant"] { display: none; }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .topbar a, .privacy-link, .footer a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .topbar a { text-decoration: none; }
+
+    .lang-toggle {
+      font: inherit;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+
+    .button {
       display: inline-block;
       text-decoration: none;
       color: white;
@@ -289,10 +330,72 @@
       transition: opacity 0.2s ease;
     }
 
-    .app-link:hover {
-      opacity: 0.92;
+    .button:hover { opacity: 0.92; }
+
+    .button.secondary {
+      color: var(--primary);
+      background: var(--card);
+      border: 1px solid var(--line);
     }
 
+    .hero-actions, .app-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 16px;
+    }
+
+    .hero-actions { justify-content: center; margin-top: 24px; }
+
+    .privacy-link { font-size: 0.88rem; }
+
+    .block { margin-top: 64px; }
+
+    .block-title {
+      margin: 0 0 18px;
+      font-size: 1.8rem;
+      line-height: 1.25;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 22px;
+      line-height: 1.75;
+    }
+
+    .panel h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    .panel p { margin: 0; color: var(--muted); }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skills li {
+      background: #eef6e4;
+      color: #3d6b3a;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .contact { text-align: center; }
+    .contact .hero-actions { margin-top: 18px; }
+
+    .footer {
+      margin-top: 48px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
 
     @media (max-width: 640px) {
       .container { padding-top: 32px; }
@@ -304,31 +407,65 @@
 </head>
 <body>
   <div class="container">
+    <nav class="topbar">
+      <a href="#services"><span lang="zh-Hant">服務</span><span lang="en">Services</span></a>
+      <a href="#work"><span lang="zh-Hant">作品</span><span lang="en">Work</span></a>
+      <a href="#about"><span lang="zh-Hant">關於</span><span lang="en">About</span></a>
+      <a href="#contact"><span lang="zh-Hant">聯絡</span><span lang="en">Contact</span></a>
+      <button class="lang-toggle" type="button"><span lang="zh-Hant">English</span><span lang="en">中文</span></button>
+    </nav>
+
     <header class="header">
-      <h1>Bamboo Grove Studio</h1>
-      <div class="eyebrow">Android Apps</div>
+      <h1>Leo Chen</h1>
+      <div class="eyebrow">Bamboo Grove Studio</div>
       <p class="subtitle">
-        A lightweight showcase of the apps we have developed, each designed with a clear purpose,
-        smooth user experience, and practical everyday usage.
+        <span lang="zh-Hant">獨立 Android 開發者，承接 App 開發案。以下是我開發並上架 Google Play 的作品。</span><span lang="en">Independent Android developer, available for freelance projects. Below are apps I have built and published on Google Play.</span>
       </p>
+      <div class="hero-actions">
+        <a class="button" href="mailto:nt82518@gmail.com"><span lang="zh-Hant">洽談合作</span><span lang="en">Start a project</span></a>
+        <a class="button secondary" href="#work"><span lang="zh-Hant">看作品</span><span lang="en">See my work</span></a>
+      </div>
     </header>
 
     <main>
+      <section class="block" id="services" aria-labelledby="services-title">
+        <h2 class="block-title" id="services-title"><span lang="zh-Hant">服務項目</span><span lang="en">Services</span></h2>
+        <div class="apps">
+          <div class="panel">
+            <h3><span lang="zh-Hant">Android App 開發</span><span lang="en">Android app development</span></h3>
+            <p><span lang="zh-Hant">從需求整理、介面實作到上架 Google Play。</span><span lang="en">From requirements and UI to release on Google Play.</span></p>
+          </div>
+          <div class="panel">
+            <h3><span lang="zh-Hant">廣告與數據整合</span><span lang="en">Ads and analytics integration</span></h3>
+            <p><span lang="zh-Hant">AdMob、Meta Audience Network、使用者同意流程、當機回報與分析。</span><span lang="en">AdMob, Meta Audience Network, user consent flow, crash reporting and analytics.</span></p>
+          </div>
+          <div class="panel">
+            <h3><span lang="zh-Hant">維護與功能更新</span><span lang="en">Maintenance and updates</span></h3>
+            <p><span lang="zh-Hant">既有 App 的問題修正、新功能與系統版本相容。</span><span lang="en">Bug fixes, new features and new Android version support for existing apps.</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="work" aria-labelledby="work-title">
+        <h2 class="block-title" id="work-title"><span lang="zh-Hant">作品</span><span lang="en">Work</span></h2>
       <!-- BUILD:apps -->
       <section class="app-section" aria-labelledby="tools-title">
-        <h2 class="section-title" id="tools-title">Tools</h2>
+        <h3 class="section-title" id="tools-title"><span lang="zh-Hant">工具</span><span lang="en">Tools</span></h3>
         <div class="apps">
           <article class="app-card">
             <div class="icon-wrap">
               <div class="app-icon" style="background: linear-gradient(135deg, #7cc576, #3f9a4e)"><img src="img/barcode_scanner.png" alt="Barcode Scanner Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">Barcode Scanner</h3>
-              <span class="app-tag">Utility</span>
+              <h4 class="app-name">Barcode Scanner</h4>
+              <span class="app-tag"><span lang="zh-Hant">實用工具</span><span lang="en">Utility</span></span>
               <p class="app-desc">
-                Quickly scan barcodes and QR codes with your camera. Ideal for product lookup, inventory checking, and fast information retrieval.
+                <span lang="zh-Hant">用相機快速掃描條碼與 QR Code，適合查詢商品、盤點庫存與快速取得資訊。</span><span lang="en">Quickly scan barcodes and QR codes with your camera. Ideal for product lookup, inventory checking, and fast information retrieval.</span>
               </p>
-              <a class="app-link" href="https://play.google.com/store/apps/details?id=com.sun.leo.barcodescanner" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.sun.leo.barcodescanner" target="_blank" rel="noopener noreferrer"><span lang="zh-Hant">前往 Google Play</span><span lang="en">View on Google Play</span></a>
+                <a class="privacy-link" href="BarcodeScannerPrivacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+              </div>
             </div>
           </article>
 
@@ -337,12 +474,15 @@
               <div class="app-icon" style="background: linear-gradient(135deg, #f6c86a, #e8a04c)"><img src="img/fat_record.png" alt="Fat Record Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">Fat Record</h3>
-              <span class="app-tag">Health</span>
+              <h4 class="app-name">Fat Record</h4>
+              <span class="app-tag"><span lang="zh-Hant">健康</span><span lang="en">Health</span></span>
               <p class="app-desc">
-                A simple daily health record app for tracking body metrics and personal goals, helping users stay aware of changes over time.
+                <span lang="zh-Hant">簡單的每日健康紀錄 App，追蹤身體數值與個人目標，掌握長期變化。</span><span lang="en">A simple daily health record app for tracking body metrics and personal goals, helping users stay aware of changes over time.</span>
               </p>
-              <a class="app-link" href="https://play.google.com/store/apps/details?id=com.sun.leo.fat" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.sun.leo.fat" target="_blank" rel="noopener noreferrer"><span lang="zh-Hant">前往 Google Play</span><span lang="en">View on Google Play</span></a>
+                <a class="privacy-link" href="FatPrivacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+              </div>
             </div>
           </article>
 
@@ -351,31 +491,37 @@
               <div class="app-icon" style="background: linear-gradient(135deg, #c9dc7a, #8fbc5a)"><img src="img/mandala_grid.png" alt="Mandala Grid Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">Mandala Grid</h3>
-              <span class="app-tag">Creative</span>
+              <h4 class="app-name">Mandala Grid</h4>
+              <span class="app-tag"><span lang="zh-Hant">創意思考</span><span lang="en">Creative</span></span>
               <p class="app-desc">
-                A reflective thinking app inspired by the mandala nine-square method, helping users organize ideas, explore perspectives, and clarify personal insights in a calm, structured way.
+                <span lang="zh-Hant">以曼陀羅九宮格法為靈感的思考工具，用沉靜、有結構的方式整理想法、探索觀點、釐清洞見。</span><span lang="en">A reflective thinking app inspired by the mandala nine-square method, helping users organize ideas, explore perspectives, and clarify personal insights in a calm, structured way.</span>
               </p>
-              <a class="app-link" href="https://play.google.com/store/apps/details?id=com.sun.leo.mandalagrid" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.sun.leo.mandalagrid" target="_blank" rel="noopener noreferrer"><span lang="zh-Hant">前往 Google Play</span><span lang="en">View on Google Play</span></a>
+                <a class="privacy-link" href="MandalaGridPrivacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+              </div>
             </div>
           </article>
         </div>
       </section>
 
       <section class="app-section" aria-labelledby="games-title">
-        <h2 class="section-title" id="games-title">Games</h2>
+        <h3 class="section-title" id="games-title"><span lang="zh-Hant">遊戲</span><span lang="en">Games</span></h3>
         <div class="apps">
           <article class="app-card">
             <div class="icon-wrap">
               <div class="app-icon" style="background: #4a5942"><img src="img/classic_sudoku.png" alt="Classic Sudoku Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">Classic Sudoku</h3>
-              <span class="app-tag">Game</span>
+              <h4 class="app-name">Classic Sudoku</h4>
+              <span class="app-tag"><span lang="zh-Hant">遊戲</span><span lang="en">Game</span></span>
               <p class="app-desc">
-                The classic 9x9 puzzle with four difficulty levels and a new board every game. Take notes, resume from auto-save, and unlock 12 achievements.
+                <span lang="zh-Hant">經典 9x9 數獨，四種難度、每局都是新題目。支援筆記、自動存檔續玩，還有 12 項成就可解鎖。</span><span lang="en">The classic 9x9 puzzle with four difficulty levels and a new board every game. Take notes, resume from auto-save, and unlock 12 achievements.</span>
               </p>
-              <a class="app-link" href="https://play.google.com/store/apps/details?id=com.bamboo.classic.sudoku" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.bamboo.classic.sudoku" target="_blank" rel="noopener noreferrer"><span lang="zh-Hant">前往 Google Play</span><span lang="en">View on Google Play</span></a>
+                <a class="privacy-link" href="ClassicGamePrivacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+              </div>
             </div>
           </article>
 
@@ -384,12 +530,15 @@
               <div class="app-icon" style="background: linear-gradient(135deg, #8fcf6e, #4f9e5a)"><img src="img/classic_2048.png" alt="Classic 2048 Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">Classic 2048</h3>
-              <span class="app-tag">Game</span>
+              <h4 class="app-name">Classic 2048</h4>
+              <span class="app-tag"><span lang="zh-Hant">遊戲</span><span lang="en">Game</span></span>
               <p class="app-desc">
-                A clean and addictive 2048 puzzle game that challenges your strategy and decision-making, with smooth controls and classic gameplay.
+                <span lang="zh-Hant">簡潔又耐玩的 2048 益智遊戲，操作流暢、玩法經典，考驗你的策略與判斷。</span><span lang="en">A clean and addictive 2048 puzzle game that challenges your strategy and decision-making, with smooth controls and classic gameplay.</span>
               </p>
-              <a class="app-link" href="https://play.google.com/store/apps/details?id=com.sun.leo.classic2048" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.sun.leo.classic2048" target="_blank" rel="noopener noreferrer"><span lang="zh-Hant">前往 Google Play</span><span lang="en">View on Google Play</span></a>
+                <a class="privacy-link" href="ClassicGamePrivacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+              </div>
             </div>
           </article>
 
@@ -398,18 +547,65 @@
               <div class="app-icon" style="background: linear-gradient(135deg, #f9d29a, #e9b26b)"><img src="img/classic_snake.png" alt="Classic Snake Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">Classic Snake</h3>
-              <span class="app-tag">Game</span>
+              <h4 class="app-name">Classic Snake</h4>
+              <span class="app-tag"><span lang="zh-Hant">遊戲</span><span lang="en">Game</span></span>
               <p class="app-desc">
-                Guide your snake, eat food, and avoid collisions. Choose wall-pass or traditional mode, catch static or moving bonus insects, and set your starting speed as the challenge grows.
+                <span lang="zh-Hant">控制貪食蛇吃食物、避免碰撞。可選穿牆或傳統模式、捕捉靜止或移動的獎勵昆蟲，並自訂起始速度。</span><span lang="en">Guide your snake, eat food, and avoid collisions. Choose wall-pass or traditional mode, catch static or moving bonus insects, and set your starting speed as the challenge grows.</span>
               </p>
-              <a class="app-link" href="https://play.google.com/store/apps/details?id=com.sun.leo.snake" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="https://play.google.com/store/apps/details?id=com.sun.leo.snake" target="_blank" rel="noopener noreferrer"><span lang="zh-Hant">前往 Google Play</span><span lang="en">View on Google Play</span></a>
+                <a class="privacy-link" href="ClassicGamePrivacy.html"><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+              </div>
             </div>
           </article>
         </div>
       </section>
       <!-- /BUILD:apps -->
+      </section>
+
+      <section class="block" id="about" aria-labelledby="about-title">
+        <h2 class="block-title" id="about-title"><span lang="zh-Hant">關於我</span><span lang="en">About</span></h2>
+        <div class="panel">
+          <p><span lang="zh-Hant">我是 Leo Chen，以 Bamboo Grove Studio 的名義開發輕量、實用的 Android App 與遊戲，重視清楚的用途與順暢的操作體驗。</span><span lang="en">I'm Leo Chen. As Bamboo Grove Studio I build lightweight, practical Android apps and games with a clear purpose and a smooth user experience.</span></p>
+          <ul class="skills">
+            <li>Android</li><li>Room</li><li>ML Kit</li><li>AppFunctions</li><li>Firebase</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="block contact" id="contact" aria-labelledby="contact-title">
+        <h2 class="block-title" id="contact-title"><span lang="zh-Hant">聯絡我</span><span lang="en">Contact</span></h2>
+        <p class="subtitle"><span lang="zh-Hant">有 App 想法或需要協助？來信說明需求、時程與預算。</span><span lang="en">Have an app idea or need a hand? Email me your scope, timeline and budget.</span></p>
+        <div class="hero-actions">
+          <a class="button" href="mailto:nt82518@gmail.com">nt82518@gmail.com</a>
+          <a class="button secondary" href="https://github.com/wintersunsunsun" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
     </main>
+
+    <footer class="footer">© 2026 Leo Chen · Bamboo Grove Studio</footer>
   </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      function apply(lang) {
+        root.dataset.lang = lang;
+        root.lang = lang === "zh" ? "zh-Hant" : "en";
+      }
+      var saved = null;
+      try { saved = localStorage.getItem("lang"); } catch (e) {}
+      var asked = new URLSearchParams(location.search).get("lang") || saved;
+      apply(asked === "zh" || asked === "en" ? asked : /^zh/i.test(navigator.language) ? "zh" : "en");
+      document.querySelector(".lang-toggle").addEventListener("click", function () {
+        var next = root.dataset.lang === "zh" ? "en" : "zh";
+        apply(next);
+        try { localStorage.setItem("lang", next); } catch (e) {}
+        var url = new URL(location.href);
+        url.searchParams.delete("lang");
+        history.replaceState(null, "", url);
+      });
+    })();
+  </script>
 </body>
 </html>

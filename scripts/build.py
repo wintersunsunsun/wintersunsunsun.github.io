@@ -17,26 +17,42 @@ CARD = """          <article class="app-card">
               <div class="app-icon" style="background: {iconBackground}"><img src="{icon}" alt="{name} Icon"></div>
             </div>
             <div class="app-body">
-              <h3 class="app-name">{name}</h3>
-              <span class="app-tag">{tag}</span>
+              <h4 class="app-name">{name}</h4>
+              <span class="app-tag">{tag_both}</span>
               <p class="app-desc">
-                {description}
+                {description_both}
               </p>
-              <a class="app-link" href="{url}" target="_blank" rel="noopener noreferrer">View on Google Play</a>
+              <div class="app-actions">
+                <a class="button" href="{url}" target="_blank" rel="noopener noreferrer">{play_label}</a>
+                <a class="privacy-link" href="{privacy}">{privacy_label}</a>
+              </div>
             </div>
           </article>"""
 
 SECTION = """      <section class="app-section" aria-labelledby="{id}-title">
-        <h2 class="section-title" id="{id}-title">{title}</h2>
+        <h3 class="section-title" id="{id}-title">{title}</h3>
         <div class="apps">
 {cards}
         </div>
       </section>"""
 
 
+def both(zh, en):
+    """Both languages in the markup; CSS shows the active one."""
+    return f'<span lang="zh-Hant">{zh}</span><span lang="en">{en}</span>'
+
+
 def card(app):
     values = {k: html.escape(v) for k, v in app.items()}
-    return CARD.format(url=PLAY_URL + values["package"], **values)
+    if not (ROOT / app["privacy"]).is_file():
+        raise SystemExit(f"privacy page {app['privacy']} not found")
+    return CARD.format(
+        url=PLAY_URL + values["package"],
+        tag_both=both(values["tagZh"], values["tag"]),
+        description_both=both(values["descriptionZh"], values["description"]),
+        play_label=both("前往 Google Play", "View on Google Play"),
+        privacy_label=both("隱私權政策", "Privacy Policy"),
+        **values)
 
 
 def item_list(apps):
@@ -86,12 +102,12 @@ def main():
     page = path.read_text(encoding="utf-8")
     page = fill(page, "itemlist", item_list(apps))
     page = fill(page, "apps", "\n\n".join(
-        SECTION.format(id=s["id"], title=html.escape(s["title"]),
+        SECTION.format(id=s["id"], title=both(html.escape(s["titleZh"]), html.escape(s["title"])),
                        cards="\n\n".join(card(a) for a in s["apps"]))
         for s in sections))
-    page = set_meta(page, "description", f"Bamboo Grove Studio develops lightweight Android apps and games, including {listed}.")
-    page = set_meta(page, "keywords", ", ".join(["Bamboo Grove Studio", "Android apps", *names]))
-    page = set_meta(page, "og:description", f"A showcase of lightweight Android apps and games: {listed}.")
+    page = set_meta(page, "description", f"Leo Chen (Bamboo Grove Studio) — freelance Android developer. 承接 Android App 開發。Apps: {listed}.")
+    page = set_meta(page, "keywords", ", ".join(["Leo Chen", "Bamboo Grove Studio", "Android developer", "freelance", "App 接案", *names]))
+    page = set_meta(page, "og:description", f"Android App 接案與作品展示 · Freelance Android development. {listed}.")
     path.write_text(page, encoding="utf-8")
     print(f"index.html updated with {len(apps)} apps")
 

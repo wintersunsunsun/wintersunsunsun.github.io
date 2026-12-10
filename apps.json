@@ -12,7 +12,10 @@
           "tag": "Utility",
           "description": "Quickly scan barcodes and QR codes with your camera. Ideal for product lookup, inventory checking, and fast information retrieval.",
           "schemaType": "MobileApplication",
-          "applicationCategory": "UtilitiesApplication"
+          "applicationCategory": "UtilitiesApplication",
+          "tagZh": "實用工具",
+          "descriptionZh": "用相機快速掃描條碼與 QR Code，適合查詢商品、盤點庫存與快速取得資訊。",
+          "privacy": "BarcodeScannerPrivacy.html"
         },
         {
           "name": "Fat Record",
@@ -22,7 +25,10 @@
           "tag": "Health",
           "description": "A simple daily health record app for tracking body metrics and personal goals, helping users stay aware of changes over time.",
           "schemaType": "MobileApplication",
-          "applicationCategory": "HealthApplication"
+          "applicationCategory": "HealthApplication",
+          "tagZh": "健康",
+          "descriptionZh": "簡單的每日健康紀錄 App，追蹤身體數值與個人目標，掌握長期變化。",
+          "privacy": "FatPrivacy.html"
         },
         {
           "name": "Mandala Grid",
@@ -32,9 +38,13 @@
           "tag": "Creative",
           "description": "A reflective thinking app inspired by the mandala nine-square method, helping users organize ideas, explore perspectives, and clarify personal insights in a calm, structured way.",
           "schemaType": "MobileApplication",
-          "applicationCategory": "LifestyleApplication"
+          "applicationCategory": "LifestyleApplication",
+          "tagZh": "創意思考",
+          "descriptionZh": "以曼陀羅九宮格法為靈感的思考工具，用沉靜、有結構的方式整理想法、探索觀點、釐清洞見。",
+          "privacy": "MandalaGridPrivacy.html"
         }
-      ]
+      ],
+      "titleZh": "工具"
     },
     {
       "id": "games",
@@ -47,7 +57,10 @@
           "iconBackground": "#4a5942",
           "tag": "Game",
           "description": "The classic 9x9 puzzle with four difficulty levels and a new board every game. Take notes, resume from auto-save, and unlock 12 achievements.",
-          "schemaType": "VideoGame"
+          "schemaType": "VideoGame",
+          "tagZh": "遊戲",
+          "descriptionZh": "經典 9x9 數獨，四種難度、每局都是新題目。支援筆記、自動存檔續玩，還有 12 項成就可解鎖。",
+          "privacy": "ClassicGamePrivacy.html"
         },
         {
           "name": "Classic 2048",
@@ -56,7 +69,10 @@
           "iconBackground": "linear-gradient(135deg, #8fcf6e, #4f9e5a)",
           "tag": "Game",
           "description": "A clean and addictive 2048 puzzle game that challenges your strategy and decision-making, with smooth controls and classic gameplay.",
-          "schemaType": "VideoGame"
+          "schemaType": "VideoGame",
+          "tagZh": "遊戲",
+          "descriptionZh": "簡潔又耐玩的 2048 益智遊戲，操作流暢、玩法經典，考驗你的策略與判斷。",
+          "privacy": "ClassicGamePrivacy.html"
         },
         {
           "name": "Classic Snake",
@@ -65,9 +81,13 @@
           "iconBackground": "linear-gradient(135deg, #f9d29a, #e9b26b)",
           "tag": "Game",
           "description": "Guide your snake, eat food, and avoid collisions. Choose wall-pass or traditional mode, catch static or moving bonus insects, and set your starting speed as the challenge grows.",
-          "schemaType": "VideoGame"
+          "schemaType": "VideoGame",
+          "tagZh": "遊戲",
+          "descriptionZh": "控制貪食蛇吃食物、避免碰撞。可選穿牆或傳統模式、捕捉靜止或移動的獎勵昆蟲，並自訂起始速度。",
+          "privacy": "ClassicGamePrivacy.html"
         }
-      ]
+      ],
+      "titleZh": "遊戲"
     }
   ]
 }
