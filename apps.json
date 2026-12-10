@@ -1,0 +1,73 @@
+{
+  "sections": [
+    {
+      "id": "tools",
+      "title": "Tools",
+      "apps": [
+        {
+          "name": "Barcode Scanner",
+          "package": "com.sun.leo.barcodescanner",
+          "icon": "img/barcode_scanner.png",
+          "iconBackground": "linear-gradient(135deg, #7cc576, #3f9a4e)",
+          "tag": "Utility",
+          "description": "Quickly scan barcodes and QR codes with your camera. Ideal for product lookup, inventory checking, and fast information retrieval.",
+          "schemaType": "MobileApplication",
+          "applicationCategory": "UtilitiesApplication"
+        },
+        {
+          "name": "Fat Record",
+          "package": "com.sun.leo.fat",
+          "icon": "img/fat_record.png",
+          "iconBackground": "linear-gradient(135deg, #f6c86a, #e8a04c)",
+          "tag": "Health",
+          "description": "A simple daily health record app for tracking body metrics and personal goals, helping users stay aware of changes over time.",
+          "schemaType": "MobileApplication",
+          "applicationCategory": "HealthApplication"
+        },
+        {
+          "name": "Mandala Grid",
+          "package": "com.sun.leo.mandalagrid",
+          "icon": "img/mandala_grid.png",
+          "iconBackground": "linear-gradient(135deg, #c9dc7a, #8fbc5a)",
+          "tag": "Creative",
+          "description": "A reflective thinking app inspired by the mandala nine-square method, helping users organize ideas, explore perspectives, and clarify personal insights in a calm, structured way.",
+          "schemaType": "MobileApplication",
+          "applicationCategory": "LifestyleApplication"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games",
+      "apps": [
+        {
+          "name": "Classic Sudoku",
+          "package": "com.bamboo.classic.sudoku",
+          "icon": "img/classic_sudoku.png",
+          "iconBackground": "#4a5942",
+          "tag": "Game",
+          "description": "The classic 9x9 puzzle with four difficulty levels and a new board every game. Take notes, resume from auto-save, and unlock 12 achievements.",
+          "schemaType": "VideoGame"
+        },
+        {
+          "name": "Classic 2048",
+          "package": "com.sun.leo.classic2048",
+          "icon": "img/classic_2048.png",
+          "iconBackground": "linear-gradient(135deg, #8fcf6e, #4f9e5a)",
+          "tag": "Game",
+          "description": "A clean and addictive 2048 puzzle game that challenges your strategy and decision-making, with smooth controls and classic gameplay.",
+          "schemaType": "VideoGame"
+        },
+        {
+          "name": "Classic Snake",
+          "package": "com.sun.leo.snake",
+          "icon": "img/classic_snake.png",
+          "iconBackground": "linear-gradient(135deg, #f9d29a, #e9b26b)",
+          "tag": "Game",
+          "description": "Guide your snake, eat food, and avoid collisions. Choose wall-pass or traditional mode, catch static or moving bonus insects, and set your starting speed as the challenge grows.",
+          "schemaType": "VideoGame"
+        }
+      ]
+    }
+  ]
+}
