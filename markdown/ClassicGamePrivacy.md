@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date: December 10, 2026**
+**Effective Date: December 28, 2026**
 
 This Privacy Policy describes how **Classic Sudoku**, **Classic 2048**, and **Classic Snake** (each, "the App") handle your information. The Apps are developed by **Bamboo Grove Studio** ("we," "our") as ad-supported apps. This service is provided at no cost and is intended for use as is.
 
@@ -48,7 +48,7 @@ These third parties process information under their own privacy policies, linked
 We value your trust, and your game data stays on your device apart from any device backup described above. But remember that no method of transmission over the internet, or method of electronic storage, is 100% secure and reliable, and we cannot guarantee absolute security.
 
 ## 5. Children's Privacy
-The Apps are not directed at children under the age of 13, and we do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you believe that your child has provided us with personal information, please contact us so that we can take the necessary actions. To keep content suitable for a general audience, the App limits the maximum ad content rating it requests to "G" (suitable for all audiences).
+The Apps are not directed at children under the age of 13, and we do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you believe that your child has provided us with personal information, please contact us so that we can take the necessary actions. To keep content suitable for a general audience, the App limits the maximum ad content rating it requests to "PG" (parental guidance).
 
 ## 6. Changes to This Privacy Policy
 We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
