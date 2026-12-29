@@ -9,7 +9,7 @@
   <main>
     <h1>Privacy Policy</h1>
 
-    <p><strong>Effective Date: December 23, 2026</strong></p>
+    <p><strong>Effective Date: December 29, 2026</strong></p>
 
     <p>This Privacy Policy describes how <strong>Arcane Pinball</strong> (魔導彈珠台, "the App") handles your information. The App is developed by <strong>Bamboo Grove Studio</strong> ("we," "our") as an ad-supported game. This service is provided at no cost and is intended for use as is.</p>
 
@@ -18,12 +18,16 @@
     <p>The App does not require an account and does not ask you for any personally identifiable information. We do not operate our own servers. The App does use third-party services that may collect information used to identify you.</p>
 
     <h3>Data Stored on Your Device</h3>
-    <p>Your high score, settings (sound effects, vibration and language), in-game coins and mana, unlocked features and unfinished game are stored only on your device. Android backup is turned off for the App. This data is removed when you uninstall the App or clear its data.</p>
+    <p>Your high score, settings (sound effects, vibration and language), in-game coins and mana, unlocked features and unfinished game are stored only on your device. Android backup is turned off for the App. This data is removed when you uninstall the App or clear its data. The App also sends limited gameplay statistics and crash reports, described under "Gameplay Statistics" and "Crash Reports" below, and checks for required updates, described under "Update Check".</p>
 
     <h3>Third-Party Service Providers</h3>
     <p>The App uses the following third-party services, which may collect information under their own privacy policies.</p>
     <ul>
       <li><a href="https://support.google.com/admob/answer/6128543?hl=en">Google AdMob</a></li>
+      <li><a href="https://firebase.google.com/support/privacy">Google Analytics for Firebase</a></li>
+      <li><a href="https://firebase.google.com/support/privacy">Firebase Crashlytics</a></li>
+      <li><a href="https://firebase.google.com/support/privacy">Firebase Remote Config</a></li>
+      <li><a href="https://policies.google.com/privacy">Google Play Games Services</a></li>
       <li><a href="https://support.google.com/admob/answer/10113005">Google User Messaging Platform (UMP)</a></li>
       <li><a href="https://policies.google.com/privacy">Google Play Services</a></li>
     </ul>
@@ -39,22 +43,40 @@
     <h3>Advertising</h3>
     <p>The App shows banner ads on the main menu and settings screens. It also offers optional rewarded ads: you choose whether to watch one to restore mana or to get one more ball. Ads are provided by Google AdMob. The App uses the advertising ID permission so that ads can be served and measured. You can reset or delete your advertising ID in your Android settings. The App limits the maximum ad content rating it requests to "PG" (parental guidance).</p>
 
+    <h3>Gameplay Statistics</h3>
+    <p>On Android, the App uses Google Analytics for Firebase to understand how the game is played and to balance it. When a game starts or ends, it sends the table played, the mana left, the coins earned, the score, the play time, the rank reached, whether the extra ball was used and whether the game was finished. Google Analytics also automatically collects an app instance ID, basic device and app information (such as device model, operating system version, language and app version), approximate location derived from your IP address, and general usage such as first opens and sessions. We do not send your name, email address or any other information that directly identifies you.</p>
+
+    <p>These statistics are not collected in regions where consent is required by law (such as the European Economic Area and the United Kingdom). Each time the App starts, collection stays off until Google's User Messaging Platform (UMP) confirms that consent is not required in your region. That result applies until the App is closed.</p>
+
+    <h3>Crash Reports</h3>
+    <p>On Android, the App uses Firebase Crashlytics to find and fix crashes. If the App crashes or stops responding, a report is stored on your device and is normally sent the next time the App starts. It contains technical details of the crash, device and app information (such as device model, operating system version and app version), a randomly generated installation identifier, the table selected and the screen that was open (such as the menu or the game). It may also include the recent gameplay statistics events described above (such as the score, coins earned and play time). It does not contain your name, email address or any other information that directly identifies you.</p>
+
+    <p>While crash reporting is on, Crashlytics also sends a short session record when you use the App, even if it does not crash. The record contains the installation identifier and device and app information, and is used to measure how many users have crash-free sessions.</p>
+
+    <p>Crash reporting is off when the App is first installed. It is turned on only after UMP confirms that consent is not required in your region, and turned off when UMP reports that consent is required. While it is off, a crash report stays on your device and is not sent; if crash reporting is turned on later, the stored report is then sent. The App remembers this setting between launches until UMP is checked again, so if you travel to a region where consent is required, a report from an earlier session and a session record may be sent when the App starts, before the setting is turned off.</p>
+
+    <h3>Update Check</h3>
+    <p>On Android, the App uses Firebase Remote Config when it starts to find out whether your version needs to be updated. This check runs in all regions and does not depend on your ad consent choice, because the App needs it to tell you when a version is no longer supported. The request includes your IP address, a randomly generated installation identifier, and basic device and app information (such as country, language, time zone, operating system version and app version). It may also include the time the App was first opened if Google Analytics has recorded it. We do not send gameplay data with this check, and we do not use it for advertising, for personalization or to analyze how you play. The settings received are stored on your device. If you are offline, the App uses the settings it last received.</p>
+
+    <h3>Google Play Games Services</h3>
+    <p>On Android, the App uses Google Play Games Services to provide achievements. When the App starts, it tries to sign you in automatically with your Google Play Games profile. This happens in all regions and does not depend on your ad consent choice. If you are signed in and have completed an achievement, the App tells Google which achievement to unlock, and Google stores it with your Play Games profile. According to Google, the service also collects your gamer profile (such as your gamer name and avatar), and analytics and diagnostic information used to improve its software. The App does not read or store your gamer name, avatar or player ID, and does not send your score, coins or other game data to this service. You can play without signing in. You can manage or delete your Play Games data in your Play Games profile or Google Account settings.</p>
+
     <h3>Consent for Ads</h3>
     <p>In regions where it is required by law (such as the European Economic Area and the United Kingdom), the App uses Google's User Messaging Platform (UMP) to ask for your consent before ads are requested. The App does not request ads until the consent rules permit it. Your consent choice is stored on your device by the Google UMP SDK. Where required, you can review, change, or withdraw your choice at any time through the "Ad privacy options" button on the Settings screen.</p>
 
     <h2>2. Permissions</h2>
     <ul>
-      <li><strong>Internet and network state</strong>: to load ads. The game itself can be played offline.</li>
+      <li><strong>Internet and network state</strong>: to load ads, check for required updates, sign in to Google Play Games Services and unlock achievements, and send gameplay statistics and crash reports. The game itself can be played offline.</li>
       <li><strong>Advertising ID</strong>: used by Google AdMob, as described above.</li>
       <li><strong>Vibration</strong>: for haptic feedback, which you can turn off in Settings.</li>
       <li><strong>Wake lock, foreground service and basic phone state</strong>: declared by the Google Mobile Ads SDK so that it can deliver ads. They do not give the App access to your calls, contacts or phone number.</li>
     </ul>
 
     <h2>3. Service Providers</h2>
-    <p>We may employ third-party companies to provide the Service on our behalf (such as serving ads). These third parties process information under their own privacy policies, linked above.</p>
+    <p>We may employ third-party companies to provide the Service on our behalf (such as serving ads, measuring gameplay statistics, reporting crashes, checking for updates and providing achievements). These third parties process information under their own privacy policies, linked above.</p>
 
     <h2>4. Security</h2>
-    <p>Your game data stays on your device. No method of transmission over the internet, or method of electronic storage, is 100% secure and reliable, and we cannot guarantee absolute security.</p>
+    <p>Your saved game stays on your device; only the statistics, crash reports, update check and achievement data described above are sent. No method of transmission over the internet, or method of electronic storage, is 100% secure and reliable, and we cannot guarantee absolute security.</p>
 
     <h2>5. Children's Privacy</h2>
     <p>The App is not directed at children under the age of 13, and we do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you believe that your child has provided us with personal information, please contact us so that we can take the necessary actions.</p>
