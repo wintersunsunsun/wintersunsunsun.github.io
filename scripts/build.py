@@ -22,9 +22,9 @@ CARD = """          <article class="app-card">
               <p class="app-desc">
                 {description_both}
               </p>
+              <p class="app-privacy"><a class="privacy-link" href="{privacy}">{privacy_label}</a></p>
               <div class="app-actions">
                 <a class="button" href="{url}" target="_blank" rel="noopener noreferrer">{play_label}</a>
-                <a class="privacy-link" href="{privacy}">{privacy_label}</a>
               </div>
             </div>
           </article>"""

@@ -5,17 +5,17 @@
       "title": "Tools",
       "apps": [
         {
-          "name": "Barcode Scanner",
-          "package": "com.sun.leo.barcodescanner",
-          "icon": "img/barcode_scanner.png",
-          "iconBackground": "linear-gradient(135deg, #7cc576, #3f9a4e)",
-          "tag": "Utility",
-          "description": "Quickly scan barcodes and QR codes with your camera. Ideal for product lookup, inventory checking, and fast information retrieval.",
+          "name": "Mandala Grid",
+          "package": "com.sun.leo.mandalagrid",
+          "icon": "img/mandala_grid.png",
+          "iconBackground": "linear-gradient(135deg, #c9dc7a, #8fbc5a)",
+          "tag": "Creative",
+          "description": "A reflective thinking app inspired by the mandala nine-square method, helping users organize ideas, explore perspectives, and clarify personal insights in a calm, structured way.",
           "schemaType": "MobileApplication",
-          "applicationCategory": "UtilitiesApplication",
-          "tagZh": "實用工具",
-          "descriptionZh": "用相機快速掃描條碼與 QR Code，適合查詢商品、盤點庫存與快速取得資訊。",
-          "privacy": "BarcodeScannerPrivacy.html"
+          "applicationCategory": "LifestyleApplication",
+          "tagZh": "創意思考",
+          "descriptionZh": "以曼陀羅九宮格法為靈感的思考工具，用沉靜、有結構的方式整理想法、探索觀點、釐清洞見。",
+          "privacy": "MandalaGridPrivacy.html"
         },
         {
           "name": "Fat Record",
@@ -31,17 +31,17 @@
           "privacy": "FatPrivacy.html"
         },
         {
-          "name": "Mandala Grid",
-          "package": "com.sun.leo.mandalagrid",
-          "icon": "img/mandala_grid.png",
-          "iconBackground": "linear-gradient(135deg, #c9dc7a, #8fbc5a)",
-          "tag": "Creative",
-          "description": "A reflective thinking app inspired by the mandala nine-square method, helping users organize ideas, explore perspectives, and clarify personal insights in a calm, structured way.",
+          "name": "Barcode Scanner",
+          "package": "com.sun.leo.barcodescanner",
+          "icon": "img/barcode_scanner.png",
+          "iconBackground": "linear-gradient(135deg, #7cc576, #3f9a4e)",
+          "tag": "Utility",
+          "description": "Quickly scan barcodes and QR codes with your camera. Ideal for product lookup, inventory checking, and fast information retrieval.",
           "schemaType": "MobileApplication",
-          "applicationCategory": "LifestyleApplication",
-          "tagZh": "創意思考",
-          "descriptionZh": "以曼陀羅九宮格法為靈感的思考工具，用沉靜、有結構的方式整理想法、探索觀點、釐清洞見。",
-          "privacy": "MandalaGridPrivacy.html"
+          "applicationCategory": "UtilitiesApplication",
+          "tagZh": "實用工具",
+          "descriptionZh": "用相機快速掃描條碼與 QR Code，適合查詢商品、盤點庫存與快速取得資訊。",
+          "privacy": "BarcodeScannerPrivacy.html"
         }
       ],
       "titleZh": "工具"
@@ -50,6 +50,30 @@
       "id": "games",
       "title": "Games",
       "apps": [
+        {
+          "name": "Arcane Pinball",
+          "package": "com.bamboo.arcane.pinball",
+          "icon": "img/arcane_pinball.png",
+          "iconBackground": "#242528",
+          "tag": "Game",
+          "description": "A magic-themed pinball game where every table is a spell with its own rules. Climb from Apprentice to Archmage, unlock lasting abilities, and enjoy multiball.",
+          "schemaType": "VideoGame",
+          "tagZh": "遊戲",
+          "descriptionZh": "魔法主題的彈珠台遊戲，每張檯面都是一種魔法、各有規則。從學徒晉升超魔導士，解鎖永久能力，享受多球齊發的快感。",
+          "privacy": "ArcanePinballPrivacyPolicy.html"
+        },
+        {
+          "name": "Classic Snake",
+          "package": "com.sun.leo.snake",
+          "icon": "img/classic_snake.png",
+          "iconBackground": "linear-gradient(135deg, #f9d29a, #e9b26b)",
+          "tag": "Game",
+          "description": "Guide your snake, eat food, and avoid collisions. Choose wall-pass or traditional mode, catch static or moving bonus insects, and set your starting speed as the challenge grows.",
+          "schemaType": "VideoGame",
+          "tagZh": "遊戲",
+          "descriptionZh": "控制貪食蛇吃食物、避免碰撞。可選穿牆或傳統模式、捕捉靜止或移動的獎勵昆蟲，並自訂起始速度。",
+          "privacy": "ClassicGamePrivacy.html"
+        },
         {
           "name": "Classic Sudoku",
           "package": "com.bamboo.classic.sudoku",
@@ -72,18 +96,6 @@
           "schemaType": "VideoGame",
           "tagZh": "遊戲",
           "descriptionZh": "簡潔又耐玩的 2048 益智遊戲，操作流暢、玩法經典，考驗你的策略與判斷。",
-          "privacy": "ClassicGamePrivacy.html"
-        },
-        {
-          "name": "Classic Snake",
-          "package": "com.sun.leo.snake",
-          "icon": "img/classic_snake.png",
-          "iconBackground": "linear-gradient(135deg, #f9d29a, #e9b26b)",
-          "tag": "Game",
-          "description": "Guide your snake, eat food, and avoid collisions. Choose wall-pass or traditional mode, catch static or moving bonus insects, and set your starting speed as the challenge grows.",
-          "schemaType": "VideoGame",
-          "tagZh": "遊戲",
-          "descriptionZh": "控制貪食蛇吃食物、避免碰撞。可選穿牆或傳統模式、捕捉靜止或移動的獎勵昆蟲，並自訂起始速度。",
           "privacy": "ClassicGamePrivacy.html"
         }
       ],
